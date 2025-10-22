@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+h1 {
+    height: 100px;
+    background-color: #70B2B2;
+    text-align: center;
+    align-content: center;
+    color: #016B61;
+}
+
+button#addBook {
+    background-color: #016B61;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    padding: 15px;
+    padding-right: 35px;
+    padding-left: 35px;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+dialog {
+    margin: auto; /* automatsko centriranje */
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+h4 {
+    margin-bottom: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-button {
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#confirm {
+    background-color: #016B61;
+}
+
+#cancel {
+    background-color: red;
+}
+
+#container {
+    display: flex;
+    gap: 30px;
+    margin: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background-color: #9ECFD4;
+    border: 3px solid #E5E9C5;
+    border-radius: 10px;
+}
